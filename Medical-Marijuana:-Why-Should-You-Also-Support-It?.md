@@ -2,11 +2,11 @@ Marijuana isn't a new term. It has, in fact, turned out to be a drug for several
 
 Across the nation, where dealing with medical marijuana is legalized for both medical and recreational purposes, hundreds and thousands of patients are prescribed to undergo the MMJ treatment. As per the recent survey, given are the top five states with the maximum number of medical marijuana users.
 
-California – around 529,831
-Michigan – around 109,425
-Washington – around 104,024
-Colorado – 98,741
-Arizona – 57,365
+* California – around 529,831
+* Michigan – around 109,425
+* Washington – around 104,024
+* Colorado – 98,741
+* Arizona – 57,365
 
 Medical marijuana gets the upper hand on the pharmaceutical drugs when it comes to improving medical conditions (this is what I feel). How? Well… I've read several stories of patients, where they were treated only with medical marijuana. Many of them have indeed mentioned that this amazing herb has given them a second life. All in all, I can say that MMJ infused products not only improve health conditions, but also the quality of life. People have agreed to the fact that the prescribed amount of medical marijuana has helped them enhance performance at work and better their relationship with their families.
 
